@@ -1,0 +1,163 @@
+/*===========================
+    RESET GLOBAL
+    REMOVE PADRÕES ESTRANHO DO NAVEGADOR
+    =============================/*
+
+* {
+margin: 0;
+padding: 0;
+box-sizing:border-box;
+}
+
+/*========================
+CONFIGURAÇÃO BASE DO SITE
+==========================*/
+
+body{
+    background-color: #000000;
+    color: #ffffff;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.5;
+}
+
+/*===========================
+HEADER( topo do site)
+==========================*/
+
+.header-principal {
+
+    width: 100%;
+    padding: 20px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+
+}
+
+/* LOGO DO SITE */
+
+.logo h1 {
+
+    font-size: 24px;
+    color: #7b2cbf;
+
+}
+
+/* ======================
+BARRA DE BUSCA
+=======================*/
+
+.barra-busca {
+
+    width: 100%;;
+    max-width: 500px;
+
+    display: flex;
+    gap: 10px;
+
+}
+
+/* CAMPO DE TEXTO */
+
+#campo-busca {
+
+    flex: 1;
+
+    padding: 12px;
+
+    border: none;
+    border-radius: 8px;
+
+    outline: none;
+
+}
+
+/*  BOTÃO DE BUSCA */
+
+#botao-busca{
+
+    padding: 12px 16px;
+
+    border: none;
+    border-radius: 8px;
+
+    background-color: #5a189a;
+
+    color: white;
+
+    cursor: pointer;
+
+}
+
+/* ======================
+ ÁREA PRINCIPAL
+ =======================*/
+
+ .conteudo-principal {
+
+    padding: 20px;
+
+ }
+
+ /*===================
+ SEÇÃO DE PRODUTOS
+ ====================*/
+
+ .secao-produtos h2 {
+
+    margin-bottom: 20px;
+
+ }
+
+ /* GRADE DOS PRODUTOS */
+
+ .grade-produtos {
+
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+
+ }
+
+ /* CARD DE PRODUTO */
+
+ .produto {
+
+    background-color: #111111;
+
+    padding: 15px;
+
+    border-radius: 10px;
+
+ }
+
+ /*=====================
+ RODAPÉ
+ ======================*/
+
+ .rodape {
+
+    margin-top: 40px;
+    padding: 20px;
+
+    text-align: center;
+
+    font-size: 14px;
+    color: #aaaaaa;
+
+ }
+
+ /*====================
+ RESPOSIVIDADE (DESKTOP)
+ =======================*/
+
+ @media (min-width: 768px) {
+
+    .grade-produtos{
+
+        grid-template-columns: repeat(3, 1ft);
+        
+    }
+ }
